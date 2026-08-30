@@ -6,7 +6,7 @@ const supportedProviders = ['github', 'gitlab'];
 /**
  * OAuth scopes for each provider: the scope to request when the client doesn’t ask for one, the
  * separator the provider expects between multiple scopes, and the scopes that may be requested.
- *
+ *jjj
  * A client can ask for a narrower scope than the default — Sveltia CMS does this with its
  * `auth_scope` backend option, so a public repository doesn’t require access to a contributor’s
  * private ones — but only from this list. The endpoint is reachable by anyone, and a token minted
