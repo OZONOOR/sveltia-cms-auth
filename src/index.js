@@ -216,10 +216,11 @@ const handleAuth = async (request, env) => {
     }
 
     const params = new URLSearchParams({
-      client_id: GITHUB_CLIENT_ID,
-      scope,
-      state: csrfToken,
-    });
+  client_id: GITHUB_CLIENT_ID,
+  scope,
+  state: csrfToken,
+  prompt: 'select_account',
+});
 
     authURL = `https://${GITHUB_HOSTNAME}/login/oauth/authorize?${params.toString()}`;
   }
